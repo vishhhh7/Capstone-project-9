@@ -1,4 +1,4 @@
-# Serverless Image Resizer
+# Serverless Image Resizer 
 
 An automatic image resizing pipeline built on AWS Lambda and S3. When an image is uploaded to a bucket's `uploads/` folder, a Lambda function automatically resizes it and saves the result to `resized/` in the same bucket.
 
